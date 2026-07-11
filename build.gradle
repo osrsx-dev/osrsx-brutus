@@ -2,6 +2,7 @@ apply plugin: 'io.osrsx.plugin'
 
 osrsxPlugin {
     id = 'brutus'
+    main = 'io.osrsx.plugins.bossing.BrutusPlugin'
     group = 'io.osrsx.plugins'
     version = '1.2.0'
     name = 'Brutus'

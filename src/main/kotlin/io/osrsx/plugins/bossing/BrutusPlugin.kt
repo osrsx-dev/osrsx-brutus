@@ -22,7 +22,6 @@ import io.osrsx.boss.TrackingAttacker
 import io.osrsx.config.PluginConfig
 import io.osrsx.plugin.HasOverlay
 import io.osrsx.plugin.HasSceneOverlay
-import io.osrsx.plugin.PluginDescriptor
 import io.osrsx.plugin.SceneGraphics
 import io.osrsx.plugin.ScriptGui
 import java.awt.Color
@@ -47,12 +46,6 @@ import kotlin.math.max
  * Built on the shared `osrsx-boss-lib` engine; its live dodge/geometry viz is drawn through the SDK's
  * [HasSceneOverlay] world-paint hook.
  */
-@PluginDescriptor(
-    name = "Brutus",
-    description = "Kills the F2P cow boss Brutus (Lumbridge cow field) by dodging his telegraphed specials.",
-    author = "osrsx",
-    tags = ["combat", "boss", "f2p"],
-)
 class BrutusPlugin : AbstractBossPlugin(), HasSceneOverlay, HasOverlay {
 
     object Config : PluginConfig("brutus") {
